@@ -1,0 +1,1 @@
+print("Welcome to day1 of my python journey")
