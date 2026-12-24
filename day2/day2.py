@@ -44,6 +44,9 @@ print(b)
 #They also follow rules of variables...
 
 
+a = 5
+print(a)
+
 
 
 
