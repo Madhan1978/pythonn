@@ -43,9 +43,35 @@ print(b)
 #Identifiers --> Names given to variables,functions,classes,modules.....
 #They also follow rules of variables...
 
-
+'''
 a = 5
 print(a)
+'''
+'''
+name = "madhan"
+age = 23
+percent = 94.10
+valid = True
+print(type(percent)) # type --> returns datatype of an obj
+print(type(valid))
+'''
+
+#Punctuators --> They helps us in storing data --> [],(),{}
+#[] --> Lists , () --> tuple , {} --> sets and dictionaries
+
+#Operators --> Operators perform operations over operands
+# +, -, *, /, **, %(modulus), //
+
+'''
+price = 1250
+discount = 0.10
+tax = 0.05
+final_bill = price - (price*discount)
+final_bill = final_bill + final_bill*tax
+print(final_bill)
+'''
+
+
 
 
 
